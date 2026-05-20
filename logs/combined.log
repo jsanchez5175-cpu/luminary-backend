@@ -1,0 +1,9 @@
+2026-05-20T00:58:31.546Z [[32minfo[39m]: PostgreSQL connected
+2026-05-20T00:58:31.554Z [[32minfo[39m]: Redis connected
+2026-05-20T00:58:31.554Z [[32minfo[39m]: WebSocket server ready at /ws
+2026-05-20T00:58:31.554Z [[32minfo[39m]: WebSocket initialized
+2026-05-20T00:58:31.556Z [[32minfo[39m]: Market jobs scheduled — crypto monitoring 24/7
+2026-05-20T00:58:31.557Z [[32minfo[39m]: Market jobs started
+2026-05-20T00:58:31.560Z [[32minfo[39m]: 💎 Luminary API on port 4000 — 12 features live
+2026-05-20T00:59:32.854Z [[34mdebug[39m]: GET /health
+2026-05-20T00:59:32.956Z [[34mdebug[39m]: GET /favicon.ico
